@@ -16,6 +16,7 @@ async function start(api, repository) {
     })
 
     api(app, repository);
+    
 
     app.use((error, req, res, next) => {
         console.error(error);
